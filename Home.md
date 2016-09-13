@@ -30,3 +30,7 @@ To send the file:
 You will be credited for your contribution in the commit log. Please mention if you prefer to remain anonymous.
 
 Please be sure to explicitly state that you grant permission to this project to use the image as described on this wiki page.
+
+# See Also
+
+* [Working with test images](https://github.com/drewnoakes/metadata-extractor/wiki/Working-with-test-images) on the project wiki
