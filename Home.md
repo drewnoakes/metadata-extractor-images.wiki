@@ -1,4 +1,4 @@
-The [metadata-extractor project](https://drewnoakes.com/code/exif/) maintains a database of sample images from many different models of camera, scanner, smart phone and software product.
+The [metadata-extractor project](https://github.com/drewnoakes/metadata-extractor/) maintains a database of sample images from many different models of camera, scanner, smart phone and software product.
 
 This collection has been largely built by the contributions of many kind people from all over the world and internet.
 
